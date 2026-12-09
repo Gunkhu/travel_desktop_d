@@ -1,3 +1,12 @@
+/*
+* File: Travel.java
+* Author: Csorba Péter
+* Copyright: 2026, Csorba Péter
+* Group: Szoft II/N
+* Date: 2026-12-09
+* Github: https://github.com/Gunkhu
+* Licenc: MIT
+*/
 package com.example;
 
 public class Travel {
